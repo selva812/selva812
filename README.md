@@ -71,16 +71,6 @@ Full Stack Developer with 1+ year experience building performant web/mobile apps
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=selva812&show_icons=true&theme=radical&hide_border=true" width="48%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=selva812&theme=radical&hide_border=true" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=selva812&layout=compact&theme=radical&hide_border=true" width="98%"/>
-</p>
-
----
-
 ## 🌐 Connect With Me
 
 <p align="center">
